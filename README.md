@@ -1,6 +1,10 @@
 # Hi, I'm Lara AlKahtani 👋
 
-**Information Systems student (AI & Data Science track) at Prince Sultan University** · AI Solutions Engineer at Sama Style · President of the AI Club at PSU · KAUST Academy AI Specialization (2026–2027)
+**Information Systems student (AI & Data Science track) at Prince Sultan University**
+
+- AI Solutions Engineer at Sama Style
+- President of the AI Club at PSU
+- KAUST Academy AI Specialization (2026–2027)
 
 I like turning messy, real-world data into models and decisions a business can act on — from predicting which orders lose money to designing how systems and data should fit together across a company.
 
@@ -16,9 +20,9 @@ I like turning messy, real-world data into models and decisions a business can a
 
 ## Skills
 
-**AI & data:** Python · pandas · NumPy · scikit-learn · Matplotlib · seaborn · WEKA · Jupyter / Colab
-**Web & databases:** HTML · CSS · JavaScript · Node.js · Express · MySQL · Bootstrap
-**Business & architecture:** TOGAF · ArchiMate · business process analysis · requirements and gap analysis
+- **AI & data:** Python · pandas · NumPy · scikit-learn · Matplotlib · seaborn · WEKA · Jupyter / Colab
+- **Web & databases:** HTML · CSS · JavaScript · Node.js · Express · MySQL · Bootstrap
+- **Business & architecture:** TOGAF · ArchiMate · business process analysis · requirements and gap analysis
 
 ## Connect
 
